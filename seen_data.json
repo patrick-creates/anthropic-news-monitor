@@ -2355,5 +2355,33 @@
       }
     ],
     "rules_version": 2
+  },
+  "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "text": "Related articles\nExpanding our partnership with GSA to bring Claude to all levels of government\nView more\nA joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle\n:\nWe strongly support the\nguidance issued\nby the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.",
+    "date": "Dec 2, 2026",
+    "date_estimated": false,
+    "category": "Uncategorized",
+    "category_source": "rules",
+    "category_confidence": 0.0,
+    "entities": [
+      {
+        "type": "company",
+        "name": "Amazon"
+      },
+      {
+        "type": "company",
+        "name": "Google"
+      },
+      {
+        "type": "company",
+        "name": "Microsoft"
+      },
+      {
+        "type": "company",
+        "name": "OpenAI"
+      }
+    ],
+    "verifier_error": "3 attempts failed, last: ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=30)"
   }
 }

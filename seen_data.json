@@ -2361,9 +2361,9 @@
     "text": "Related articles\nExpanding our partnership with GSA to bring Claude to all levels of government\nView more\nA joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle\n:\nWe strongly support the\nguidance issued\nby the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.",
     "date": "Dec 2, 2026",
     "date_estimated": false,
-    "category": "Uncategorized",
-    "category_source": "rules",
-    "category_confidence": 0.0,
+    "category": "Cybersecurity & Safeguards",
+    "category_source": "verifier_override",
+    "category_confidence": 0.75,
     "entities": [
       {
         "type": "company",
@@ -2382,6 +2382,8 @@
         "name": "OpenAI"
       }
     ],
-    "verifier_error": "3 attempts failed, last: ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=30)"
+    "category_rule_guess": "Uncategorized",
+    "category_verifier_reason": "The statement focuses on adopting post-quantum cryptography standards to secure infrastructure against future quantum threats.",
+    "rules_version": 2
   }
 }

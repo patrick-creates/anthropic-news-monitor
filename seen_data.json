@@ -2454,5 +2454,21 @@
     "category_rule_guess": "Uncategorized",
     "category_verifier_reason": "The article outlines policy principles and legislative proposals regarding independent safety evaluations for frontier AI models.",
     "rules_version": 2
+  },
+  "https://www.anthropic.com/news/model-hardware-standard-arm": {
+    "title": "Advancing the Model Hardware Standard with Arm",
+    "text": "01\nMaking physical devices accessible to AI agents\nRelated articles\nGenentech: Implementing MHS for lab automation\nView more\nFor the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the\nModel Hardware Standard\n(MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard\u2019s networking features and is working with its hardware and cloud partners as they adopt MHS.\nMaking physical devices accessible to AI agents\nMHS, currently in research preview, lets agents control different devices from a single interface, with safety limits set for each device. Companies across the life sciences, advanced manufacturing, robotics, aerospace, and more use it to let AI agents connect to and operate their equipment.\nArm has helped take MHS from single devices to large fleets, so authorized agents can find and operate many devices across a network. On a factory floor, for instance, an agent can coordinate robots and cameras from different manufacturers. Arm\u2019s work also extends to devices with limited memory and power. For example, MHS can run on the chip inside a temperature sensor so an agent can take readings without needing a separate computer to relay them.\nExpanding the types of devices agents can operate\nOver the past several months, Anthropic and Arm have been working with hardware vendors and cloud providers to integrate MHS into their products. Here are a few examples:\nChips:\nInfineon is making its chips compatible with MHS, and NXP Semiconductors is exploring how to build the standard into the AI software it provides to device makers.\nRobots:\nUniversal Robots, a maker of collaborative robot arms used in factories, has used MHS to let AI agents program its robots, with each robot\u2019s own safety limits in place. It is working toward making MHS available in the software its customers use to run their robots.\nCloud computing:\nAWS is adding MHS support to Strands Agents, its open-source toolkit for building AI agents, so businesses can connect their agents to robots and factory machines. Oracle is exploring how MHS could let agents running on its cloud platform coordinate robots in data centers and automated labs.\nTo get a sense of what agents can do with MHS, read our\ncase studies\n, where researchers share how they worked with Claude on projects in fields such as drug discovery, neuroscience, and quantum computing. You can also learn about the companies bringing MHS to their products in\nArm\u2019s announcement\n.\nGoing forward\nDuring the research preview, we\u2019re testing and refining MHS with partners. Together with Arm and HHMI Janelia, we\u2019re preparing to make the standard open source so anyone building hardware can connect their devices to AI agents. We\u2019ll have more to share soon.",
+    "date": "Dec 16, 2026",
+    "date_estimated": false,
+    "category": "Uncategorized",
+    "category_source": "rules",
+    "category_confidence": 0.0,
+    "entities": [
+      {
+        "type": "company",
+        "name": "AWS"
+      }
+    ],
+    "verifier_error": "3 attempts failed, last: ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=30)"
   }
 }

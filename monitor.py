@@ -17,9 +17,9 @@ import requests
 from bs4 import BeautifulSoup
 from datetime import datetime, timedelta, timezone
 from string import Template
-from collections import Counter, defaultdict
+from collections import Counter
 
-from categorize import (categorize_article, CATEGORIES, verifier_failures, VERIFIER_KEY_ENV,
+from categorize import (categorize_article, verifier_failures, VERIFIER_KEY_ENV,
                         verifier_disabled, RULES_VERSION)
 
 NEWS_URL = "https://www.anthropic.com/news"

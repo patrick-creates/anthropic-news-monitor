@@ -147,9 +147,6 @@ CATEGORIES: list[str] = list(dict.fromkeys(c for c, _ in CATEGORY_RULES))
 # 0.75 "override" onto a non-answer.
 VERIFIER_CATEGORIES: list[str] = CATEGORIES
 
-# Exposed for callers that want the full label space including the fallback.
-ALL_CATEGORIES: list[str] = CATEGORIES + ["Uncategorized"]
-
 
 # ---------------------------------------------------------------------------
 # Entity extraction
